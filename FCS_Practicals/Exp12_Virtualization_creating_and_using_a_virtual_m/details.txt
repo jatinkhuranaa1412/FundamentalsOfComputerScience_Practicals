@@ -13,22 +13,29 @@ To understand the concept of virtualization by creating and using a virtual mach
 
 CONCEPTS USED
 -------------
-1) Virtualization: Running several isolated operating systems on one physical machine.
-2) Hypervisor: Software such as Oracle VirtualBox that creates and manages virtual machines.
+1) Virtualization: Running one or more isolated operating systems on a single physical machine.
+2) Hypervisor / emulator: Software such as UTM (based on QEMU) that creates and manages virtual machines on macOS.
 3) Virtual resources: RAM, CPU cores and a virtual disk are allocated to each guest.
-4) Host and guest: The physical computer is the host and the virtual machine is the guest.
+4) Host and guest: The physical computer is the host and the virtual machine running Ubuntu is the guest.
 
 APPLICATION
 -----------
-Hardware virtualization support (Intel VT-x or AMD-V) must be enabled in the BIOS; otherwise the hypervisor cannot run 64-bit guests efficiently.
+The guest here is an ARM64 (aarch64) Ubuntu machine running on a QEMU virtual machine with 4 GB of memory, so the whole operating system runs inside a window on the host computer.
 
 CODE FILE
 ---------
-vboxmanage_commands.sh
+None. This experiment is performed in graphical tools (browser consoles or the UTM virtual machine manager), so only the details are given.
+
+PROCEDURE IN UTM
+-----------------
+1. Install UTM on the host computer and download the Ubuntu ISO image for ARM64.
+2. Click Create a New Virtual Machine, choose Virtualize and then Linux.
+3. Select the Ubuntu ISO, set the memory to 4 GB and the disk size, then save the virtual machine.
+4. Start the virtual machine, install Ubuntu and sign in.
+5. Confirm in UTM that the status is Started and note the architecture, machine type and memory.
 
 STEPS (COMPILATION AND EXECUTION)
 ---------------------------------
-Step 1: Install Oracle VirtualBox and download the Ubuntu 24.04 ISO image.
-Step 2: Click New in VirtualBox, enter the name FCS-Ubuntu-Jatin, select the ISO, 2048 MB RAM, 2 CPUs and a 20 GB virtual disk (or use the VBoxManage commands).
-Step 3: Start the virtual machine and install Ubuntu in it.
-Step 4: Run systemd-detect-virt inside the guest to confirm that it is virtualized.
+Step 1: Open UTM and select the Linux virtual machine from the list on the left.
+Step 2: Click the play button to start it and wait for the Ubuntu screen.
+Step 3: Check the Status, Architecture, Machine and Memory details shown below the screen.

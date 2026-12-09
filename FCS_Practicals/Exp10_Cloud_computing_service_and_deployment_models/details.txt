@@ -24,13 +24,13 @@ The higher the service model, the less the user has to manage: in IaaS the user 
 
 CODE FILE
 ---------
-None. This experiment is performed on cloud consoles, so only the details are given.
+None. This experiment is performed in graphical tools (browser consoles or the UTM virtual machine manager), so only the details are given.
 
 HANDS-ON ACTIVITIES
--------------------
-1. SaaS: Sign in to Google Docs, create a document named Cloud_Lab_Jatin_Khurana_2610990500 and share it with the teacher.
-2. PaaS: Open the Google Cloud console, open App Engine and study how an application is deployed without configuring a server.
-3. IaaS: Open the Compute Engine (or AWS EC2) page and study the options for creating a virtual machine (done in the next experiment).
+--------------------
+1. SaaS: Sign in to Google Docs in the browser and create a document on the cloud computing models. The software runs entirely in the browser with nothing installed.
+2. PaaS: Sign in to the Google Cloud console and study the platform services (such as App Engine) that deploy applications without configuring a server.
+3. IaaS: Study the Compute Engine option (Create a VM) that provides virtual machines on demand, as used in the next experiment.
 4. Identify the deployment model used by each service and record the observations in the table below.
 
 OBSERVATION TABLE
