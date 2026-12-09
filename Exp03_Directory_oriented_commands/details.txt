@@ -1,0 +1,33 @@
+EXPERIMENT NO. 3
+========================================
+Title   : Directory-oriented commands
+Lab No. : 5-6
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+Execute the directory-oriented commands cd, pwd, mkdir and rmdir and their options.
+
+CONCEPTS USED
+-------------
+1) pwd: Prints the absolute path of the working directory.
+2) cd: Changes the working directory; cd .. moves up and cd ~ moves to the home directory.
+3) mkdir: Creates directories; -p creates parent directories and -v is verbose.
+4) rmdir: Removes empty directories only; -p removes parents too.
+
+APPLICATION
+-----------
+rmdir refuses to delete a directory that still has content, which protects files from accidental removal.
+
+CODE FILE
+---------
+commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Open the terminal.
+Step 2: Create the working directory and run the commands in order.
+Step 3: Note the error produced when rmdir is used on a non-empty directory.

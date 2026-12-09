@@ -1,0 +1,34 @@
+EXPERIMENT NO. 11
+========================================
+Title   : Cloud-based virtual machine and Linux operations
+Lab No. : 24-25
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+CONCEPTS USED
+-------------
+1) Virtual machine instance: A virtual server running in the provider’s data centre.
+2) Machine type, region and image: Decide the CPU and memory, the location and the operating system.
+3) SSH: Secure shell used to log in to the remote instance.
+4) gcloud CLI: Command-line tool for managing Google Cloud resources.
+
+APPLICATION
+-----------
+A stopped or deleted instance does not incur compute charges, so the instance must be removed after the experiment.
+
+CODE FILE
+---------
+gcloud_commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Sign in to console.cloud.google.com and create or select a project.
+Step 2: Go to Compute Engine > VM instances > Create instance. Name it fcs-vm-jatin, region asia-south1 (Mumbai), machine type e2-micro and boot disk Ubuntu 24.04 LTS.
+Step 3: Click SSH next to the running instance (or use gcloud compute ssh) and run the Linux commands.
+Step 4: Stop or delete the instance to avoid charges.

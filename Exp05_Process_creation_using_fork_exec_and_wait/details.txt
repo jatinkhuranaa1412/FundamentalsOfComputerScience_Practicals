@@ -1,0 +1,36 @@
+EXPERIMENT NO. 5
+========================================
+Title   : Process creation using fork(), exec() and wait()
+Lab No. : 9-10
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+Write programs to create and manage processes using the system calls fork(), exec() and wait(). Study the parent-child relationship and the process life cycle in Linux.
+
+CONCEPTS USED
+-------------
+1) fork(): Creates a child process; it returns 0 in the child and the child PID in the parent.
+2) exec(): Replaces the current process image with a new program.
+3) wait(): Makes the parent wait until the child terminates and collects its exit status.
+4) Process life cycle: new, ready, running, waiting and terminated; an unreaped child becomes a zombie.
+
+APPLICATION
+-----------
+The parent calls wait() so that the child is cleaned up properly; without it the terminated child remains as a zombie entry in the process table.
+
+CODE FILE
+---------
+exp05.c
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Save the program as exp05.c in VS Code or any editor.
+Step 2: Open the terminal.
+Step 3: Compile the program:
+    gcc exp05.c -o exp05
+Step 4: Run the program:
+    ./exp05

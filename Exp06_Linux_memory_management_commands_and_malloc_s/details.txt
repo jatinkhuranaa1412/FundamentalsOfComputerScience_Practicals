@@ -1,0 +1,38 @@
+EXPERIMENT NO. 6
+========================================
+Title   : Linux memory management commands and malloc/sbrk
+Lab No. : 11-13
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+Implement Linux memory management commands: overview, free, vmstat and memory allocation system calls (malloc, sbrk). Analyse how memory is allocated and utilised by running processes.
+
+CONCEPTS USED
+-------------
+1) free: Shows total, used, free and cached memory and swap.
+2) vmstat: Reports virtual memory, swap, I/O and CPU statistics.
+3) malloc(): Allocates a block of heap memory; free() releases it.
+4) sbrk(): Moves the program break, which is the end of the heap segment.
+
+APPLICATION
+-----------
+malloc() usually obtains a large chunk from the kernel using brk/sbrk, then hands out smaller pieces; this is why the program break moves by more than the requested size.
+
+CODE FILE
+---------
+exp06.c
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Save the program as exp06.c.
+Step 2: Compile the program:
+    gcc exp06.c -o exp06
+Step 3: Run the program:
+    ./exp06
+Step 4: Run the memory commands and analyse the memory used by the processes:
+    free -h
+    vmstat 1 3

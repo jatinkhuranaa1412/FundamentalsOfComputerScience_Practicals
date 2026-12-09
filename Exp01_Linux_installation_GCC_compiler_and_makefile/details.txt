@@ -1,0 +1,80 @@
+EXPERIMENT NO. 1
+========================================
+Title   : Linux installation, GCC compiler and makefile
+Lab No. : 1-2
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+(a) Install, configure and customise Linux (Ubuntu). (b) Introduction to the GCC compiler: basics of GCC, compilation and execution of a C program. (c) Study time stamping and automate the execution using a makefile.
+
+CONCEPTS USED
+-------------
+1) Linux: Open-source, multi-user operating system; Ubuntu is a popular distribution.
+2) Package manager: apt installs, updates and removes software.
+3) GCC: Compiles C source through preprocessing, compilation, assembly and linking.
+4) Time stamping and make: Files carry access, modify and change times; make rebuilds only files that are out of date.
+
+APPLICATION
+-----------
+A makefile compares the time stamp of the source file with that of the executable, so the program is recompiled only when the source has changed.
+
+CODE FILE
+---------
+hello.c
+
+COMMANDS
+--------
+(a) Installation, configuration and customisation:
+  lsb_release -a
+  sudo apt update && sudo apt upgrade -y
+  sudo apt install build-essential nano -y
+  sudo hostnamectl set-hostname jatin-ubuntu
+  echo "alias ll='ls -alF'" >> ~/.bashrc
+  source ~/.bashrc
+  gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+
+Stages of compilation:
+  gcc --version
+  gcc -E hello.c -o hello.i      # preprocessing
+  gcc -S hello.c -o hello.s      # compilation to assembly
+  gcc -c hello.c -o hello.o      # assembly to object code
+  gcc hello.o -o hello           # linking
+  ./hello
+
+(c) Time stamping:
+  date
+  date "+%d-%m-%Y %H:%M:%S"
+  touch hello.c
+  ls -l --time-style=full-iso hello.c
+  stat hello.c | tail -n 4
+
+MAKEFILE (save as "Makefile"; command lines must start with a TAB)
+-------
+CC = gcc
+CFLAGS = -Wall
+
+all: hello
+
+hello: hello.c
+	$(CC) $(CFLAGS) hello.c -o hello
+
+clean:
+	rm -f hello hello.i hello.s hello.o
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Open the terminal using Ctrl+Alt+T and run the commands of part (a).
+Step 2: Create hello.c using nano and save it:
+    nano hello.c
+Step 3: Compile and run the program using the commands of part (b).
+    gcc hello.c -o hello
+    ./hello
+Step 4: Create the file named Makefile (the command lines must begin with a TAB) and run make:
+    nano Makefile
+    make
+    make
+    make clean

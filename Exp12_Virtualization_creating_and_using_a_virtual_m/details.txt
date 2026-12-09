@@ -1,0 +1,34 @@
+EXPERIMENT NO. 12
+========================================
+Title   : Virtualization: creating and using a virtual machine
+Lab No. : 26-28
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+CONCEPTS USED
+-------------
+1) Virtualization: Running several isolated operating systems on one physical machine.
+2) Hypervisor: Software such as Oracle VirtualBox that creates and manages virtual machines.
+3) Virtual resources: RAM, CPU cores and a virtual disk are allocated to each guest.
+4) Host and guest: The physical computer is the host and the virtual machine is the guest.
+
+APPLICATION
+-----------
+Hardware virtualization support (Intel VT-x or AMD-V) must be enabled in the BIOS; otherwise the hypervisor cannot run 64-bit guests efficiently.
+
+CODE FILE
+---------
+vboxmanage_commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Install Oracle VirtualBox and download the Ubuntu 24.04 ISO image.
+Step 2: Click New in VirtualBox, enter the name FCS-Ubuntu-Jatin, select the ISO, 2048 MB RAM, 2 CPUs and a 20 GB virtual disk (or use the VBoxManage commands).
+Step 3: Start the virtual machine and install Ubuntu in it.
+Step 4: Run systemd-detect-virt inside the guest to confirm that it is virtualized.

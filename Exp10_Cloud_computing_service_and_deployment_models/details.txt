@@ -1,0 +1,49 @@
+EXPERIMENT NO. 10
+========================================
+Title   : Cloud computing: service and deployment models
+Lab No. : 22-23
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models, through hands-on activities.
+
+CONCEPTS USED
+-------------
+1) IaaS: Provides virtual machines, storage and networks (e.g. AWS EC2, Google Compute Engine).
+2) PaaS: Provides a platform to build and deploy applications without managing servers (e.g. Google App Engine).
+3) SaaS: Ready-to-use software delivered over the internet (e.g. Gmail, Google Docs).
+4) Deployment models: Public, private, hybrid and community clouds.
+
+APPLICATION
+-----------
+The higher the service model, the less the user has to manage: in IaaS the user manages the operating system, in PaaS only the application and in SaaS nothing but the data.
+
+CODE FILE
+---------
+None. This experiment is performed on cloud consoles, so only the details are given.
+
+HANDS-ON ACTIVITIES
+-------------------
+1. SaaS: Sign in to Google Docs, create a document named Cloud_Lab_Jatin_Khurana_2610990500 and share it with the teacher.
+2. PaaS: Open the Google Cloud console, open App Engine and study how an application is deployed without configuring a server.
+3. IaaS: Open the Compute Engine (or AWS EC2) page and study the options for creating a virtual machine (done in the next experiment).
+4. Identify the deployment model used by each service and record the observations in the table below.
+
+OBSERVATION TABLE
+-----------------
+Service | Model | Deployment | Managed by user
+Google Docs | SaaS | Public cloud | Document content only
+Google App Engine | PaaS | Public cloud | Application code and data
+Compute Engine / EC2 | IaaS | Public cloud | OS, runtime, application and data
+In-house data-centre server | IaaS | Private cloud | Whole stack, inside the organisation
+Local server with public cloud backup | - | Hybrid cloud | Both public and private resources
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Open a web browser and sign in to the cloud services mentioned above.
+Step 2: Perform the SaaS, PaaS and IaaS activities one by one.
+Step 3: Take screenshots of each console and fill the observation table.

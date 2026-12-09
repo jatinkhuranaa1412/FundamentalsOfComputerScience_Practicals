@@ -1,0 +1,35 @@
+EXPERIMENT NO. 7
+========================================
+Title   : Version control and basic Git operations
+Lab No. : 14-16
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing and viewing commit history.
+
+CONCEPTS USED
+-------------
+1) Version control: Records changes to files over time so that earlier versions can be recovered.
+2) Repository: A directory tracked by Git (created with git init).
+3) Staging and commit: git add moves changes to the staging area and git commit saves a snapshot.
+4) History: git log and git diff show past commits and differences.
+
+APPLICATION
+-----------
+Every commit stores a snapshot with an author, date and message, so the project history can be reviewed or restored at any time.
+
+CODE FILE
+---------
+git_commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Install Git if required:
+    sudo apt install git -y
+Step 2: Open the terminal and configure the user name and e-mail.
+Step 3: Create the repository, add files, stage and commit them.
+Step 4: View the commit history using git log.

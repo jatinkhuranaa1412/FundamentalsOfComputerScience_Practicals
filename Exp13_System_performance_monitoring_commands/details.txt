@@ -1,0 +1,37 @@
+EXPERIMENT NO. 13
+========================================
+Title   : System performance monitoring commands
+Lab No. : 29-30
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+To analyse computer system performance by monitoring CPU utilisation, memory usage, disk activity and running processes using the Linux monitoring commands top, htop, vmstat, iostat and free.
+
+CONCEPTS USED
+-------------
+1) top and htop: Show running processes with their CPU and memory use in real time.
+2) vmstat: Reports processes, memory, swap, I/O and CPU activity.
+3) iostat: Reports CPU utilisation and disk transfer rates (part of the sysstat package).
+4) free: Displays the amount of used and free memory.
+
+APPLICATION
+-----------
+A high value in the wa (I/O wait) column or a process with continuously high %CPU helps to identify whether a slowdown is caused by the disk or by a particular process.
+
+CODE FILE
+---------
+commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Install the required packages:
+    sudo apt install htop sysstat -y
+Step 2: Run top and observe the CPU, memory and process details. Press q to quit.
+    top
+Step 3: Run htop, sort the processes by CPU (F6) and press q to quit.
+    htop
+Step 4: Run vmstat, iostat and free and analyse the results.

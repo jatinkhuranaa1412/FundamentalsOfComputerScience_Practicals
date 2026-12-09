@@ -1,0 +1,34 @@
+EXPERIMENT NO. 2
+========================================
+Title   : Basic Linux commands: navigation, files and viewing
+Lab No. : 3-4
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+Execute the basic commands of the Linux OS: navigation (ls, cd), file manipulation (cp, mv, rm) and viewing (cat, less), along with whereis, whatis and their options.
+
+CONCEPTS USED
+-------------
+1) Navigation: pwd shows the current directory, ls lists contents and cd changes directory.
+2) File manipulation: cp copies, mv moves or renames and rm deletes files.
+3) Viewing: cat prints a file and less displays it one screen at a time.
+4) Locating commands: whereis, which and whatis describe where a command is and what it does.
+
+APPLICATION
+-----------
+Options change the behaviour of a command; for example, ls -l gives a long listing and ls -a also shows hidden files.
+
+CODE FILE
+---------
+commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Open the terminal.
+Step 2: Type the commands one by one and press Enter after each command.
+Step 3: Press q to quit the less viewer.
+Step 4: Observe the output of each command.

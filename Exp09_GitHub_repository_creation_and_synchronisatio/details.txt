@@ -1,0 +1,35 @@
+EXPERIMENT NO. 9
+========================================
+Title   : GitHub repository creation and synchronisation
+Lab No. : 20-21
+Student : Jatin Khurana
+Roll No : 2610990500
+College : Chitkara University
+Submitted to: Dr. Deepinder Wadhwa
+
+AIM
+---
+To create and manage a GitHub repository and synchronise local and remote repositories using basic Git commands.
+
+CONCEPTS USED
+-------------
+1) Remote repository: A copy of the project hosted on GitHub.
+2) git remote add: Links the local repository to the remote repository (origin).
+3) git push and git pull: Send local commits to GitHub and bring remote changes to the local copy.
+4) Authentication: GitHub accepts a personal access token in place of a password for HTTPS.
+
+APPLICATION
+-----------
+Pushing and pulling keeps the local and remote copies identical, so the work is backed up online and can be shared with others.
+
+CODE FILE
+---------
+git_push_commands.sh
+
+STEPS (COMPILATION AND EXECUTION)
+---------------------------------
+Step 1: Sign in to github.com, click New repository, enter the name fcs-lab, keep it empty (no README) and click Create repository.
+Step 2: Open the terminal in the local repository created in Experiment 7.
+Step 3: Link the remote repository and push the main branch. Enter the user name and personal access token when asked.
+Step 4: Modify README.md, commit, push and then pull to confirm that both copies are synchronised.
+Step 5: Refresh the GitHub page to verify the commits.
